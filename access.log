@@ -1,0 +1,8 @@
+::1 - - [17/Jun/2026:21:14:30 +0000] "GET / HTTP/1.1" 200 10808 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+::1 - - [17/Jun/2026:21:14:30 +0000] "GET /css/styles.css HTTP/1.1" 200 5116 "https://localhost:3001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+::1 - - [17/Jun/2026:21:14:30 +0000] "GET /js/app.js HTTP/1.1" 200 16747 "https://localhost:3001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+::1 - - [17/Jun/2026:21:14:31 +0000] "GET /tasks HTTP/1.1" 401 40 "https://localhost:3001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+::1 - - [17/Jun/2026:21:14:42 +0000] "POST /login HTTP/1.1" 200 195 "https://localhost:3001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+::1 - - [17/Jun/2026:21:14:42 +0000] "GET /tasks HTTP/1.1" 200 99 "https://localhost:3001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+::1 - - [17/Jun/2026:21:14:56 +0000] "POST /tasks/1/comments HTTP/1.1" 200 150 "https://localhost:3001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
+::1 - - [17/Jun/2026:21:14:56 +0000] "GET /tasks HTTP/1.1" 200 152 "https://localhost:3001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36 Edg/149.0.0.0"
